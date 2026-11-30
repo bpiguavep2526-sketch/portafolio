@@ -46,7 +46,7 @@
               Contáctame
             </button>
 
-            <a href="/cvbrian.pdf" download="CV_Brian_Piguave.pdf"
+            <a href="cvbrian.pdf" download="CV_Brian_Piguave.pdf"
               class="btn btn-outline-custom btn-lg px-4 py-2 d-inline-flex align-items-center gap-2">
               <i class="bi bi-file-earmark-arrow-down"></i> Descargar CV
             </a>
