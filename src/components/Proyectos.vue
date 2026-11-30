@@ -106,7 +106,7 @@ const proyectosDB = [
     nombre: 'Kanblue',
     categoria: 'Gestión / Kanban',
     resumen: 'Aplicación web que permite crear proyectos con tareas adjuntas personalizables (asignación, título, descripción y estado) siguiendo la metodología KANBAN.',
-    imagen: '/img/kanblue.png',
+    imagen: 'img/kanblue.png',
     tecnologias: ['Laravel', 'PHP', 'SQL Server', 'Bootstrap', 'JavaScript'],
     repoUrl: 'https://github.com/bpiguavep2526-sketch/Kanblue.git'
   },
@@ -115,7 +115,7 @@ const proyectosDB = [
     nombre: 'ZERO GAME',
     categoria: 'EdTech / Gaming',
     resumen: 'Juego de ámbito educativo que permite a los jugadores aprender mientras se divierten, con niveles progresivos y desafíos interactivos.',
-    imagen: '/img/zero.png',
+    imagen: 'img/zero.png',
     tecnologias: ['Laravel', 'PHP', 'Python', 'JavaScript', 'SQL Server', 'Bootstrap'],
     repoUrl: 'https://github.com/EricPeralta1/zero_game.git'
   },
@@ -124,7 +124,7 @@ const proyectosDB = [
     nombre: 'Amli',
     categoria: 'Logística & BI',
     resumen: 'Plataforma para el control y gestión de rutas marítimas y mercancías, integrando reglas Incoterms para determinar responsabilidades y costos.',
-    imagen: '/img/amli.png',
+    imagen: 'img/amli.png',
     tecnologias: ['Laravel', 'PHP', 'Vue.js', 'Docker', 'Nginx', 'Superset', 'JavaScript'],
     repoUrl: 'https://github.com/EricPeralta1/fluxo.git'
   },
@@ -133,7 +133,7 @@ const proyectosDB = [
     nombre: 'Kaminos',
     categoria: 'Mapas & Rutas',
     resumen: 'Plataforma colaborativa para crear, compartir y visualizar rutas geográficas, con exportación compatible con servicios GPS como Google My Maps.',
-    imagen: '/img/kaminos.png',
+    imagen: 'img/kaminos.png',
     tecnologias: ['Vue.js', 'Node.js', 'JavaScript', 'MongoDB', 'Express'],
     repoUrl: 'https://github.com/bpiguavep2526-sketch/kaminos.git'
   }
