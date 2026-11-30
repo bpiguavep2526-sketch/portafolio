@@ -87,7 +87,7 @@
 
     </div>
 
-    <!-- Footer -->
+    
     <footer class="text-center pt-5 mt-5 border-top border-navy">
       <div class="d-flex justify-content-center gap-3 mb-3">
         <a href="https://www.linkedin.com/in/brian-piguave-pilligua/" target="_blank" rel="noopener noreferrer"
